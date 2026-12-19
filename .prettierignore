@@ -5,3 +5,4 @@ dist
 .turbo
 package-lock.json
 *.tsbuildinfo
+next-env.d.ts
