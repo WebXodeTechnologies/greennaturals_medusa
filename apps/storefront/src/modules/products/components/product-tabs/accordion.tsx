@@ -2,6 +2,11 @@ import { Text, clx } from "@modules/common/components/ui"
 import * as AccordionPrimitive from "@radix-ui/react-accordion"
 import React from "react"
 
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+const AccordionRoot = AccordionPrimitive.Root as React.ComponentType<any>
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+const AccordionItem = AccordionPrimitive.Item as React.ComponentType<any>
+
 type AccordionItemProps = AccordionPrimitive.AccordionItemProps & {
   title: string
   subtitle?: string
@@ -26,9 +31,7 @@ type AccordionProps =
 const Accordion: React.FC<AccordionProps> & {
   Item: React.FC<AccordionItemProps>
 } = ({ children, ...props }) => {
-  return (
-    <AccordionPrimitive.Root {...props}>{children}</AccordionPrimitive.Root>
-  )
+  return <AccordionRoot {...props}>{children}</AccordionRoot>
 }
 
 const Item: React.FC<AccordionItemProps> = ({
@@ -44,7 +47,7 @@ const Item: React.FC<AccordionItemProps> = ({
   ...props
 }) => {
   return (
-    <AccordionPrimitive.Item
+    <AccordionItem
       {...props}
       className={clx(
         "border-grey-20 group border-t last:mb-0 last:border-b",
@@ -80,7 +83,7 @@ const Item: React.FC<AccordionItemProps> = ({
           <div className="w-full">{children}</div>
         </div>
       </AccordionPrimitive.Content>
-    </AccordionPrimitive.Item>
+    </AccordionItem>
   )
 }
 

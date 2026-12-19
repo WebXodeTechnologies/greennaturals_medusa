@@ -4,7 +4,6 @@ import { MagnifyingGlass } from "@medusajs/icons"
 import Link from "next/link"
 import { useParams } from "next/navigation"
 import { useCallback, useEffect, useRef, useState } from "react"
-import type { SearchClient } from "instantsearch.js"
 import {
   Configure,
   InstantSearch,
@@ -138,7 +137,8 @@ const Search = () => {
       <SearchDrawer isOpen={isOpen} close={close}>
         <InstantSearch
           indexName={PRODUCT_INDEX_NAME}
-          searchClient={searchClient as unknown as SearchClient}
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any
+          searchClient={searchClient as any}
           future={{ preserveSharedStateOnUnmount: true }}
         >
           <Configure hitsPerPage={HITS_PER_PAGE} />

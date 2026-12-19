@@ -1,6 +1,5 @@
 "use client"
 
-import type { SearchClient } from "instantsearch.js"
 import { Configure, InstantSearch } from "react-instantsearch"
 
 import { PRODUCT_INDEX_NAME, searchClient } from "@lib/search-client"
@@ -20,7 +19,8 @@ const StoreTemplate = ({ currencyCode }: { currencyCode: string }) => {
       <div className="flex flex-col small:flex-row small:items-start">
         <InstantSearch
           indexName={PRODUCT_INDEX_NAME}
-          searchClient={searchClient as unknown as SearchClient}
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any
+          searchClient={searchClient as any}
           routing
           future={{ preserveSharedStateOnUnmount: true }}
         >

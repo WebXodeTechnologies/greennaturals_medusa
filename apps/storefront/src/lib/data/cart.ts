@@ -16,6 +16,25 @@ import {
 import { getRegion } from "./regions"
 import { getLocale } from "./locale-actions"
 
+type CartAddressInput = NonNullable<
+  HttpTypes.StoreUpdateCart["shipping_address"]
+>
+
+function getErrorMessage(error: unknown): string {
+  if (error instanceof Error) {
+    return error.message
+  }
+  if (
+    typeof error === "object" &&
+    error !== null &&
+    "message" in error &&
+    typeof (error as { message?: unknown }).message === "string"
+  ) {
+    return (error as { message: string }).message
+  }
+  return "An unexpected error occurred"
+}
+
 /**
  * Retrieves a cart by its ID. If no ID is provided, it will use the cart ID from the cookies.
  * @param cartId - optional - The ID of the cart to retrieve.
@@ -278,112 +297,101 @@ export async function applyPromotions(codes: string[]) {
     .catch(medusaError)
 }
 
-export async function applyGiftCard(code: string) {
-  //   const cartId = getCartId()
-  //   if (!cartId) return "No cartId cookie found"
-  //   try {
-  //     await updateCart(cartId, { gift_cards: [{ code }] }).then(() => {
-  //       revalidateTag("cart")
-  //     })
-  //   } catch (error: any) {
-  //     throw error
-  //   }
+export async function applyGiftCard(_code: string) {
+  // Legacy Medusa v1 placeholder; promotions are handled via applyPromotions.
 }
 
-export async function removeDiscount(code: string) {
-  // const cartId = getCartId()
-  // if (!cartId) return "No cartId cookie found"
-  // try {
-  //   await deleteDiscount(cartId, code)
-  //   revalidateTag("cart")
-  // } catch (error: any) {
-  //   throw error
-  // }
+export async function removeDiscount(_code: string) {
+  // Legacy Medusa v1 placeholder; promotions are handled via applyPromotions.
 }
 
 export async function removeGiftCard(
-  codeToRemove: string,
-  giftCards: any[],
-  // giftCards: GiftCard[]
+  _codeToRemove: string,
+  _giftCards: unknown[],
 ) {
-  //   const cartId = getCartId()
-  //   if (!cartId) return "No cartId cookie found"
-  //   try {
-  //     await updateCart(cartId, {
-  //       gift_cards: [...giftCards]
-  //         .filter((gc) => gc.code !== codeToRemove)
-  //         .map((gc) => ({ code: gc.code })),
-  //     }).then(() => {
-  //       revalidateTag("cart")
-  //     })
-  //   } catch (error: any) {
-  //     throw error
-  //   }
+  // Legacy Medusa v1 placeholder; promotions are handled via applyPromotions.
 }
 
 export async function submitPromotionForm(
-  currentState: unknown,
+  _currentState: unknown,
   formData: FormData,
 ) {
-  const code = formData.get("code") as string
+  const code = String(formData.get("code") ?? "").trim()
+  if (!code) {
+    return "Please enter a promotion code"
+  }
+
   try {
     await applyPromotions([code])
-  } catch (e: any) {
-    return e.message
+    return null
+  } catch (error: unknown) {
+    return getErrorMessage(error)
   }
 }
 
 // TODO: Pass a POJO instead of a form entity here
-export async function setAddresses(currentState: unknown, formData: FormData) {
+export async function setAddresses(_currentState: unknown, formData: FormData) {
+  const countryCode = String(
+    formData.get("shipping_address.country_code") ?? "",
+  )
+
   try {
     if (!formData) {
       throw new Error("No form data found when setting addresses")
     }
-    const cartId = getCartId()
+    const cartId = await getCartId()
     if (!cartId) {
       throw new Error("No existing cart found when setting addresses")
     }
 
-    const data = {
-      shipping_address: {
-        first_name: formData.get("shipping_address.first_name"),
-        last_name: formData.get("shipping_address.last_name"),
-        address_1: formData.get("shipping_address.address_1"),
-        address_2: "",
-        company: formData.get("shipping_address.company"),
-        postal_code: formData.get("shipping_address.postal_code"),
-        city: formData.get("shipping_address.city"),
-        country_code: formData.get("shipping_address.country_code"),
-        province: formData.get("shipping_address.province"),
-        phone: formData.get("shipping_address.phone"),
-      },
-      email: formData.get("email"),
-    } as any
+    const shippingAddress: CartAddressInput = {
+      first_name: String(formData.get("shipping_address.first_name") ?? ""),
+      last_name: String(formData.get("shipping_address.last_name") ?? ""),
+      address_1: String(formData.get("shipping_address.address_1") ?? ""),
+      address_2: "",
+      company: String(formData.get("shipping_address.company") ?? ""),
+      postal_code: String(formData.get("shipping_address.postal_code") ?? ""),
+      city: String(formData.get("shipping_address.city") ?? ""),
+      country_code: countryCode,
+      province: String(formData.get("shipping_address.province") ?? ""),
+      phone: String(formData.get("shipping_address.phone") ?? ""),
+    }
 
-    const sameAsBilling = formData.get("same_as_billing")
-    if (sameAsBilling === "on") data.billing_address = data.shipping_address
+    const sameAsBilling = formData.get("same_as_billing") === "on"
+    const billingAddress: CartAddressInput = sameAsBilling
+      ? shippingAddress
+      : {
+          first_name: String(formData.get("billing_address.first_name") ?? ""),
+          last_name: String(formData.get("billing_address.last_name") ?? ""),
+          address_1: String(formData.get("billing_address.address_1") ?? ""),
+          address_2: "",
+          company: String(formData.get("billing_address.company") ?? ""),
+          postal_code: String(
+            formData.get("billing_address.postal_code") ?? "",
+          ),
+          city: String(formData.get("billing_address.city") ?? ""),
+          country_code: String(
+            formData.get("billing_address.country_code") ?? "",
+          ),
+          province: String(formData.get("billing_address.province") ?? ""),
+          phone: String(formData.get("billing_address.phone") ?? ""),
+        }
 
-    if (sameAsBilling !== "on")
-      data.billing_address = {
-        first_name: formData.get("billing_address.first_name"),
-        last_name: formData.get("billing_address.last_name"),
-        address_1: formData.get("billing_address.address_1"),
-        address_2: "",
-        company: formData.get("billing_address.company"),
-        postal_code: formData.get("billing_address.postal_code"),
-        city: formData.get("billing_address.city"),
-        country_code: formData.get("billing_address.country_code"),
-        province: formData.get("billing_address.province"),
-        phone: formData.get("billing_address.phone"),
-      }
+    const emailValue = formData.get("email")
+    const data: HttpTypes.StoreUpdateCart = {
+      shipping_address: shippingAddress,
+      billing_address: billingAddress,
+      ...(typeof emailValue === "string" && emailValue.length > 0
+        ? { email: emailValue }
+        : {}),
+    }
+
     await updateCart(data)
-  } catch (e: any) {
-    return e.message
+  } catch (error: unknown) {
+    return getErrorMessage(error)
   }
 
-  redirect(
-    `/${formData.get("shipping_address.country_code")}/checkout?step=delivery`,
-  )
+  redirect(`/${countryCode}/checkout?step=delivery`)
 }
 
 /**
@@ -404,10 +412,10 @@ export async function placeOrder(cartId?: string) {
 
   const cartRes = await sdk.store.cart
     .complete(id, {}, headers)
-    .then(async (cartRes) => {
+    .then(async (res) => {
       const cartCacheTag = await getCacheTag("carts")
       revalidateTag(cartCacheTag, { expire: 0 })
-      return cartRes
+      return res
     })
     .catch(medusaError)
 
@@ -418,7 +426,7 @@ export async function placeOrder(cartId?: string) {
     const orderCacheTag = await getCacheTag("orders")
     revalidateTag(orderCacheTag, { expire: 0 })
 
-    removeCartId()
+    await removeCartId()
     redirect(`/${countryCode}/order/${cartRes?.order.id}/confirmed`)
   }
 
