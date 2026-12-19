@@ -1,0 +1,50 @@
+services:
+  redis:
+    image: redis:7-alpine
+    container_name: greennaturals-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    command: ["redis-server", "--appendonly", "yes"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: .
+      dockerfile: apps/backend/Dockerfile
+    container_name: greennaturals-backend
+    depends_on:
+      redis:
+        condition: service_healthy
+    env_file:
+      - ./apps/backend/.env
+    environment:
+      REDIS_URL: redis://redis:6379
+    ports:
+      - "9000:9000"
+    restart: unless-stopped
+
+  storefront:
+    build:
+      context: .
+      dockerfile: apps/storefront/Dockerfile
+      args:
+        NEXT_PUBLIC_MEDUSA_BACKEND_URL: ${NEXT_PUBLIC_MEDUSA_BACKEND_URL:-http://localhost:9000}
+        NEXT_PUBLIC_MEDUSA_PUBLISHABLE_KEY: ${NEXT_PUBLIC_MEDUSA_PUBLISHABLE_KEY}
+    container_name: greennaturals-storefront
+    depends_on:
+      - backend
+    env_file:
+      - ./apps/storefront/.env.local
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+volumes:
+  redis_data:
