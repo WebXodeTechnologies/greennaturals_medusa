@@ -1,11 +1,7 @@
 {
   "compilerOptions": {
     "target": "ES2017",
-    "lib": [
-      "dom",
-      "dom.iterable",
-      "esnext"
-    ],
+    "lib": ["dom", "dom.iterable", "esnext"],
     "allowJs": true,
     "skipLibCheck": true,
     "strict": true,
@@ -19,21 +15,11 @@
     "jsx": "react-jsx",
     "incremental": true,
     "paths": {
-      "@lib/*": [
-        "./src/lib/*"
-      ],
-      "@modules/*": [
-        "./src/modules/*"
-      ],
-      "@pages/*": [
-        "./src/pages/*"
-      ],
-      "types/*": [
-        "./src/types/*"
-      ],
-      "styles/*": [
-        "./src/styles/*"
-      ]
+      "@lib/*": ["./src/lib/*"],
+      "@modules/*": ["./src/modules/*"],
+      "@pages/*": ["./src/pages/*"],
+      "types/*": ["./src/types/*"],
+      "styles/*": ["./src/styles/*"]
     },
     "plugins": [
       {

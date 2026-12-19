@@ -11,9 +11,15 @@
     "start": "turbo start",
     "lint": "turbo lint",
     "test": "turbo test",
+    "format": "prettier --write \"apps/**/*.{ts,tsx,js,jsx,json,css,md}\" \"*.{json,md}\"",
+    "format:check": "prettier --check \"apps/**/*.{ts,tsx,js,jsx,json,css,md}\" \"*.{json,md}\"",
+    "typecheck": "npm --workspace=@dtc/storefront exec -- tsc --noEmit",
     "backend:seed": "turbo seed --filter=@dtc/backend",
     "backend:dev": "turbo dev --filter=@dtc/backend",
-    "storefront:dev": "turbo dev --filter=@dtc/storefront"
+    "storefront:dev": "turbo dev --filter=@dtc/storefront",
+    "docker:redis:up": "docker compose up -d redis",
+    "docker:up": "docker compose up -d --build",
+    "docker:down": "docker compose down"
   },
   "pnpm": {
     "overrides": {
