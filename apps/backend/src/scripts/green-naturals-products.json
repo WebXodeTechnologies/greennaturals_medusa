@@ -1,0 +1,739 @@
+{
+  "categories": [
+    { "name": "Edible Oils", "handle": "edible-oils" },
+    { "name": "Snacks & Eatables", "handle": "snacks-eatables" },
+    { "name": "Homemade Masalas", "handle": "homemade-masalas" }
+  ],
+  "products": [
+    {
+      "title": "Groundnut Oil",
+      "subtitle": "Cold-Pressed Wood-Pressed Kadalai Ennai",
+      "handle": "groundnut-oil",
+      "status": "published",
+      "discountable": true,
+      "category_handle": "edible-oils",
+      "thumbnail": "http://localhost:9000/static/1797731505738-img1.webp",
+      "images": ["http://localhost:9000/static/1797731505738-img1.webp"],
+      "metadata": {
+        "origin": "Namakkal, Tamil Nadu",
+        "extraction_method": "wood_pressed_marachekku",
+        "dietary_tags": "vegan,gluten_free,no_preservatives",
+        "shelf_life_months": 9,
+        "storage_instructions": "Store in a cool, dry place away from direct sunlight"
+      },
+      "options": [{ "title": "Volume", "values": ["1L", "2L", "5L"] }],
+      "variants": [
+        {
+          "title": "1L",
+          "sku": "GN-OIL-GND-1L",
+          "options": { "Volume": "1L" },
+          "metadata": { "pack_label": "1L Bottle", "servings_approx": 65 },
+          "prices": { "INR": 365, "USD": 12, "CAD": 17 }
+        },
+        {
+          "title": "2L",
+          "sku": "GN-OIL-GND-2L",
+          "options": { "Volume": "2L" },
+          "metadata": { "pack_label": "2L Jar", "servings_approx": 130 },
+          "prices": { "INR": 710, "USD": 22, "CAD": 31 }
+        },
+        {
+          "title": "5L",
+          "sku": "GN-OIL-GND-5L",
+          "options": { "Volume": "5L" },
+          "metadata": { "pack_label": "5L Tin", "servings_approx": 330 },
+          "prices": { "INR": 1720, "USD": 52, "CAD": 73 }
+        }
+      ]
+    },
+    {
+      "title": "Organic Sesame Oil",
+      "subtitle": "Cold-Pressed Nalla Ennai",
+      "handle": "organic-sesame-oil",
+      "status": "published",
+      "discountable": true,
+      "category_handle": "edible-oils",
+      "metadata": {
+        "origin": "Namakkal, Tamil Nadu",
+        "extraction_method": "cold_pressed",
+        "dietary_tags": "organic,vegan,gluten_free,no_preservatives",
+        "shelf_life_months": 9,
+        "storage_instructions": "Store in a cool, dry place away from direct sunlight"
+      },
+      "options": [{ "title": "Volume", "values": ["1L", "2L", "5L"] }],
+      "variants": [
+        {
+          "title": "1L",
+          "sku": "GN-OIL-SES-1L",
+          "options": { "Volume": "1L" },
+          "metadata": { "pack_label": "1L Bottle", "servings_approx": 65 },
+          "prices": { "INR": 480, "USD": 15, "CAD": 21 }
+        },
+        {
+          "title": "2L",
+          "sku": "GN-OIL-SES-2L",
+          "options": { "Volume": "2L" },
+          "metadata": { "pack_label": "2L Jar", "servings_approx": 130 },
+          "prices": { "INR": 940, "USD": 28, "CAD": 39 }
+        },
+        {
+          "title": "5L",
+          "sku": "GN-OIL-SES-5L",
+          "options": { "Volume": "5L" },
+          "metadata": { "pack_label": "5L Tin", "servings_approx": 330 },
+          "prices": { "INR": 2250, "USD": 65, "CAD": 91 }
+        }
+      ]
+    },
+    {
+      "title": "Organic Mustard Oil",
+      "subtitle": "Cold-Pressed Kachi Ghani Oil",
+      "handle": "organic-mustard-oil",
+      "status": "published",
+      "discountable": true,
+      "category_handle": "edible-oils",
+      "metadata": {
+        "origin": "Namakkal, Tamil Nadu",
+        "extraction_method": "cold_pressed",
+        "dietary_tags": "organic,vegan,gluten_free,no_preservatives",
+        "shelf_life_months": 9,
+        "storage_instructions": "Store in a cool, dry place away from direct sunlight"
+      },
+      "options": [{ "title": "Volume", "values": ["1L", "2L", "5L"] }],
+      "variants": [
+        {
+          "title": "1L",
+          "sku": "GN-OIL-MST-1L",
+          "options": { "Volume": "1L" },
+          "metadata": { "pack_label": "1L Bottle", "servings_approx": 65 },
+          "prices": { "INR": 320, "USD": 11, "CAD": 15 }
+        },
+        {
+          "title": "2L",
+          "sku": "GN-OIL-MST-2L",
+          "options": { "Volume": "2L" },
+          "metadata": { "pack_label": "2L Jar", "servings_approx": 130 },
+          "prices": { "INR": 620, "USD": 20, "CAD": 28 }
+        },
+        {
+          "title": "5L",
+          "sku": "GN-OIL-MST-5L",
+          "options": { "Volume": "5L" },
+          "metadata": { "pack_label": "5L Tin", "servings_approx": 330 },
+          "prices": { "INR": 1520, "USD": 46, "CAD": 65 }
+        }
+      ]
+    },
+    {
+      "title": "Pure Sesame Oil",
+      "subtitle": "Unrefined Traditional Sesame Oil",
+      "handle": "pure-sesame-oil",
+      "status": "published",
+      "discountable": true,
+      "category_handle": "edible-oils",
+      "metadata": {
+        "origin": "Namakkal, Tamil Nadu",
+        "extraction_method": "traditional_press",
+        "dietary_tags": "organic,vegan,gluten_free,no_preservatives",
+        "shelf_life_months": 9,
+        "storage_instructions": "Store in a cool, dry place away from direct sunlight"
+      },
+      "options": [{ "title": "Volume", "values": ["1L", "2L", "5L"] }],
+      "variants": [
+        {
+          "title": "1L",
+          "sku": "GN-OIL-SES2-1L",
+          "options": { "Volume": "1L" },
+          "metadata": { "pack_label": "1L Bottle", "servings_approx": 65 },
+          "prices": { "INR": 460, "USD": 14, "CAD": 20 }
+        },
+        {
+          "title": "2L",
+          "sku": "GN-OIL-SES2-2L",
+          "options": { "Volume": "2L" },
+          "metadata": { "pack_label": "2L Jar", "servings_approx": 130 },
+          "prices": { "INR": 890, "USD": 27, "CAD": 38 }
+        },
+        {
+          "title": "5L",
+          "sku": "GN-OIL-SES2-5L",
+          "options": { "Volume": "5L" },
+          "metadata": { "pack_label": "5L Tin", "servings_approx": 330 },
+          "prices": { "INR": 2150, "USD": 63, "CAD": 88 }
+        }
+      ]
+    },
+    {
+      "title": "Organic Coconut Oil",
+      "subtitle": "Cold-Pressed Virgin Coconut Oil",
+      "handle": "organic-coconut-oil",
+      "status": "published",
+      "discountable": true,
+      "category_handle": "edible-oils",
+      "metadata": {
+        "origin": "Namakkal, Tamil Nadu",
+        "extraction_method": "cold_pressed",
+        "dietary_tags": "organic,vegan,gluten_free,no_preservatives",
+        "shelf_life_months": 12,
+        "storage_instructions": "Keep sealed; solidifies naturally below 24°C"
+      },
+      "options": [{ "title": "Volume", "values": ["1L", "2L", "5L"] }],
+      "variants": [
+        {
+          "title": "1L",
+          "sku": "GN-OIL-COC-1L",
+          "options": { "Volume": "1L" },
+          "metadata": { "pack_label": "1L Bottle", "servings_approx": 65 },
+          "prices": { "INR": 450, "USD": 14, "CAD": 20 }
+        },
+        {
+          "title": "2L",
+          "sku": "GN-OIL-COC-2L",
+          "options": { "Volume": "2L" },
+          "metadata": { "pack_label": "2L Jar", "servings_approx": 130 },
+          "prices": { "INR": 870, "USD": 26, "CAD": 37 }
+        },
+        {
+          "title": "5L",
+          "sku": "GN-OIL-COC-5L",
+          "options": { "Volume": "5L" },
+          "metadata": { "pack_label": "5L Tin", "servings_approx": 330 },
+          "prices": { "INR": 2080, "USD": 61, "CAD": 85 }
+        }
+      ]
+    },
+    {
+      "title": "Naturally Roasted Sesame Oil",
+      "subtitle": "Aromatic Roasted Gingelly Oil",
+      "handle": "roasted-sesame-oil",
+      "status": "published",
+      "discountable": true,
+      "category_handle": "edible-oils",
+      "metadata": {
+        "origin": "Namakkal, Tamil Nadu",
+        "extraction_method": "naturally_roasted_pressed",
+        "dietary_tags": "vegan,gluten_free,no_preservatives",
+        "shelf_life_months": 9,
+        "storage_instructions": "Store in a cool, dry place away from direct sunlight"
+      },
+      "options": [{ "title": "Volume", "values": ["1L", "2L", "5L"] }],
+      "variants": [
+        {
+          "title": "1L",
+          "sku": "GN-OIL-RSES-1L",
+          "options": { "Volume": "1L" },
+          "metadata": { "pack_label": "1L Bottle", "servings_approx": 65 },
+          "prices": { "INR": 520, "USD": 16, "CAD": 22 }
+        },
+        {
+          "title": "2L",
+          "sku": "GN-OIL-RSES-2L",
+          "options": { "Volume": "2L" },
+          "metadata": { "pack_label": "2L Jar", "servings_approx": 130 },
+          "prices": { "INR": 1010, "USD": 30, "CAD": 42 }
+        },
+        {
+          "title": "5L",
+          "sku": "GN-OIL-RSES-5L",
+          "options": { "Volume": "5L" },
+          "metadata": { "pack_label": "5L Tin", "servings_approx": 330 },
+          "prices": { "INR": 2420, "USD": 70, "CAD": 98 }
+        }
+      ]
+    },
+    {
+      "title": "Banana Chips Salted",
+      "subtitle": "Crispy Kerala-Style Salted Plantain Chips",
+      "handle": "banana-chips-salted",
+      "status": "published",
+      "discountable": true,
+      "category_handle": "snacks-eatables",
+      "metadata": {
+        "origin": "Namakkal, Tamil Nadu",
+        "dietary_tags": "vegetarian,gluten_free,no_preservatives",
+        "shelf_life_months": 3,
+        "storage_instructions": "Keep in an airtight container after opening"
+      },
+      "options": [{ "title": "Weight", "values": ["50g", "100g", "250g"] }],
+      "variants": [
+        {
+          "title": "50g",
+          "sku": "GN-SNK-BNS-50G",
+          "options": { "Weight": "50g" },
+          "metadata": { "pack_label": "50g Pouch", "servings_approx": 2 },
+          "prices": { "INR": 50, "USD": 3, "CAD": 4 }
+        },
+        {
+          "title": "100g",
+          "sku": "GN-SNK-BNS-100G",
+          "options": { "Weight": "100g" },
+          "metadata": { "pack_label": "100g Pouch", "servings_approx": 4 },
+          "prices": { "INR": 85, "USD": 4, "CAD": 6 }
+        },
+        {
+          "title": "250g",
+          "sku": "GN-SNK-BNS-250G",
+          "options": { "Weight": "250g" },
+          "metadata": { "pack_label": "250g Pack", "servings_approx": 10 },
+          "prices": { "INR": 180, "USD": 7, "CAD": 10 }
+        }
+      ]
+    },
+    {
+      "title": "Banana Chips Mirchi",
+      "subtitle": "Spicy Chilli-Coated Plantain Chips",
+      "handle": "banana-chips-mirchi",
+      "status": "published",
+      "discountable": true,
+      "category_handle": "snacks-eatables",
+      "metadata": {
+        "origin": "Namakkal, Tamil Nadu",
+        "dietary_tags": "vegetarian,gluten_free,no_preservatives",
+        "shelf_life_months": 3,
+        "storage_instructions": "Keep in an airtight container after opening"
+      },
+      "options": [{ "title": "Weight", "values": ["50g", "100g", "250g"] }],
+      "variants": [
+        {
+          "title": "50g",
+          "sku": "GN-SNK-BNM-50G",
+          "options": { "Weight": "50g" },
+          "metadata": { "pack_label": "50g Pouch", "servings_approx": 2 },
+          "prices": { "INR": 55, "USD": 3, "CAD": 4 }
+        },
+        {
+          "title": "100g",
+          "sku": "GN-SNK-BNM-100G",
+          "options": { "Weight": "100g" },
+          "metadata": { "pack_label": "100g Pouch", "servings_approx": 4 },
+          "prices": { "INR": 95, "USD": 5, "CAD": 7 }
+        },
+        {
+          "title": "250g",
+          "sku": "GN-SNK-BNM-250G",
+          "options": { "Weight": "250g" },
+          "metadata": { "pack_label": "250g Pack", "servings_approx": 10 },
+          "prices": { "INR": 200, "USD": 8, "CAD": 11 }
+        }
+      ]
+    },
+    {
+      "title": "Biryani Masala",
+      "subtitle": "Whole-Spice Homemade Biryani Blend",
+      "handle": "biryani-masala",
+      "status": "published",
+      "discountable": true,
+      "category_handle": "homemade-masalas",
+      "metadata": {
+        "origin": "Namakkal, Tamil Nadu",
+        "dietary_tags": "vegan,gluten_free,no_preservatives",
+        "shelf_life_months": 12,
+        "storage_instructions": "Store in a cool, dry airtight container"
+      },
+      "options": [{ "title": "Weight", "values": ["50g", "100g", "250g"] }],
+      "variants": [
+        {
+          "title": "50g",
+          "sku": "GN-MSL-BIR-50G",
+          "options": { "Weight": "50g" },
+          "metadata": { "pack_label": "50g Pouch", "servings_approx": 12 },
+          "prices": { "INR": 65, "USD": 3, "CAD": 5 }
+        },
+        {
+          "title": "100g",
+          "sku": "GN-MSL-BIR-100G",
+          "options": { "Weight": "100g" },
+          "metadata": { "pack_label": "100g Pouch", "servings_approx": 25 },
+          "prices": { "INR": 125, "USD": 5, "CAD": 7 }
+        },
+        {
+          "title": "250g",
+          "sku": "GN-MSL-BIR-250G",
+          "options": { "Weight": "250g" },
+          "metadata": { "pack_label": "250g Pack", "servings_approx": 60 },
+          "prices": { "INR": 285, "USD": 10, "CAD": 14 }
+        }
+      ]
+    },
+    {
+      "title": "Red Chilli Powder",
+      "subtitle": "Sun-Dried Single-Origin Chilli Powder",
+      "handle": "red-chilli-powder",
+      "status": "published",
+      "discountable": true,
+      "category_handle": "homemade-masalas",
+      "metadata": {
+        "origin": "Namakkal, Tamil Nadu",
+        "dietary_tags": "vegan,gluten_free,no_preservatives",
+        "shelf_life_months": 12,
+        "storage_instructions": "Store in a cool, dry airtight container"
+      },
+      "options": [{ "title": "Weight", "values": ["50g", "100g", "250g"] }],
+      "variants": [
+        {
+          "title": "50g",
+          "sku": "GN-MSL-RCH-50G",
+          "options": { "Weight": "50g" },
+          "metadata": { "pack_label": "50g Pouch", "servings_approx": 20 },
+          "prices": { "INR": 55, "USD": 3, "CAD": 4 }
+        },
+        {
+          "title": "100g",
+          "sku": "GN-MSL-RCH-100G",
+          "options": { "Weight": "100g" },
+          "metadata": { "pack_label": "100g Pouch", "servings_approx": 40 },
+          "prices": { "INR": 105, "USD": 5, "CAD": 7 }
+        },
+        {
+          "title": "250g",
+          "sku": "GN-MSL-RCH-250G",
+          "options": { "Weight": "250g" },
+          "metadata": { "pack_label": "250g Pack", "servings_approx": 100 },
+          "prices": { "INR": 240, "USD": 9, "CAD": 12 }
+        }
+      ]
+    },
+    {
+      "title": "Turmeric Powder",
+      "subtitle": "High-Curcumin Homemade Manjal Podi",
+      "handle": "turmeric-powder",
+      "status": "published",
+      "discountable": true,
+      "category_handle": "homemade-masalas",
+      "metadata": {
+        "origin": "Namakkal, Tamil Nadu",
+        "dietary_tags": "organic,vegan,gluten_free,no_preservatives",
+        "shelf_life_months": 12,
+        "storage_instructions": "Store in a cool, dry airtight container"
+      },
+      "options": [{ "title": "Weight", "values": ["50g", "100g", "250g"] }],
+      "variants": [
+        {
+          "title": "50g",
+          "sku": "GN-MSL-TUR-50G",
+          "options": { "Weight": "50g" },
+          "metadata": { "pack_label": "50g Pouch", "servings_approx": 25 },
+          "prices": { "INR": 50, "USD": 3, "CAD": 4 }
+        },
+        {
+          "title": "100g",
+          "sku": "GN-MSL-TUR-100G",
+          "options": { "Weight": "100g" },
+          "metadata": { "pack_label": "100g Pouch", "servings_approx": 50 },
+          "prices": { "INR": 95, "USD": 4, "CAD": 6 }
+        },
+        {
+          "title": "250g",
+          "sku": "GN-MSL-TUR-250G",
+          "options": { "Weight": "250g" },
+          "metadata": { "pack_label": "250g Pack", "servings_approx": 125 },
+          "prices": { "INR": 215, "USD": 8, "CAD": 11 }
+        }
+      ]
+    },
+    {
+      "title": "Chicken Curry Masala",
+      "subtitle": "Slow-Roasted Gravy Spice Blend",
+      "handle": "chicken-curry-masala",
+      "status": "published",
+      "discountable": true,
+      "category_handle": "homemade-masalas",
+      "metadata": {
+        "origin": "Namakkal, Tamil Nadu",
+        "dietary_tags": "gluten_free,no_preservatives",
+        "shelf_life_months": 12,
+        "storage_instructions": "Store in a cool, dry airtight container"
+      },
+      "options": [{ "title": "Weight", "values": ["50g", "100g", "250g"] }],
+      "variants": [
+        {
+          "title": "50g",
+          "sku": "GN-MSL-CCM-50G",
+          "options": { "Weight": "50g" },
+          "metadata": { "pack_label": "50g Pouch", "servings_approx": 12 },
+          "prices": { "INR": 60, "USD": 3, "CAD": 4 }
+        },
+        {
+          "title": "100g",
+          "sku": "GN-MSL-CCM-100G",
+          "options": { "Weight": "100g" },
+          "metadata": { "pack_label": "100g Pouch", "servings_approx": 25 },
+          "prices": { "INR": 115, "USD": 5, "CAD": 7 }
+        },
+        {
+          "title": "250g",
+          "sku": "GN-MSL-CCM-250G",
+          "options": { "Weight": "250g" },
+          "metadata": { "pack_label": "250g Pack", "servings_approx": 60 },
+          "prices": { "INR": 265, "USD": 9, "CAD": 13 }
+        }
+      ]
+    },
+    {
+      "title": "Chicken Dry Fry Masala",
+      "subtitle": "Roasted Chettinad-Style Varuval Blend",
+      "handle": "chicken-dry-fry-masala",
+      "status": "published",
+      "discountable": true,
+      "category_handle": "homemade-masalas",
+      "metadata": {
+        "origin": "Namakkal, Tamil Nadu",
+        "dietary_tags": "gluten_free,no_preservatives",
+        "shelf_life_months": 12,
+        "storage_instructions": "Store in a cool, dry airtight container"
+      },
+      "options": [{ "title": "Weight", "values": ["50g", "100g", "250g"] }],
+      "variants": [
+        {
+          "title": "50g",
+          "sku": "GN-MSL-CDF-50G",
+          "options": { "Weight": "50g" },
+          "metadata": { "pack_label": "50g Pouch", "servings_approx": 12 },
+          "prices": { "INR": 65, "USD": 3, "CAD": 5 }
+        },
+        {
+          "title": "100g",
+          "sku": "GN-MSL-CDF-100G",
+          "options": { "Weight": "100g" },
+          "metadata": { "pack_label": "100g Pouch", "servings_approx": 25 },
+          "prices": { "INR": 120, "USD": 5, "CAD": 7 }
+        },
+        {
+          "title": "250g",
+          "sku": "GN-MSL-CDF-250G",
+          "options": { "Weight": "250g" },
+          "metadata": { "pack_label": "250g Pack", "servings_approx": 60 },
+          "prices": { "INR": 275, "USD": 10, "CAD": 14 }
+        }
+      ]
+    },
+    {
+      "title": "Mirchi Coriander Masala",
+      "subtitle": "Balanced Chilli & Coriander Kulambu Powder",
+      "handle": "mirchi-coriander-masala",
+      "status": "published",
+      "discountable": true,
+      "category_handle": "homemade-masalas",
+      "metadata": {
+        "origin": "Namakkal, Tamil Nadu",
+        "dietary_tags": "vegan,gluten_free,no_preservatives",
+        "shelf_life_months": 12,
+        "storage_instructions": "Store in a cool, dry airtight container"
+      },
+      "options": [{ "title": "Weight", "values": ["50g", "100g", "250g"] }],
+      "variants": [
+        {
+          "title": "50g",
+          "sku": "GN-MSL-MCM-50G",
+          "options": { "Weight": "50g" },
+          "metadata": { "pack_label": "50g Pouch", "servings_approx": 15 },
+          "prices": { "INR": 60, "USD": 3, "CAD": 4 }
+        },
+        {
+          "title": "100g",
+          "sku": "GN-MSL-MCM-100G",
+          "options": { "Weight": "100g" },
+          "metadata": { "pack_label": "100g Pouch", "servings_approx": 30 },
+          "prices": { "INR": 110, "USD": 5, "CAD": 7 }
+        },
+        {
+          "title": "250g",
+          "sku": "GN-MSL-MCM-250G",
+          "options": { "Weight": "250g" },
+          "metadata": { "pack_label": "250g Pack", "servings_approx": 75 },
+          "prices": { "INR": 255, "USD": 9, "CAD": 13 }
+        }
+      ]
+    },
+    {
+      "title": "Groundnut Chikki",
+      "subtitle": "Homemade Jaggery & Peanut Brittle",
+      "handle": "groundnut-chikki",
+      "status": "published",
+      "discountable": true,
+      "category_handle": "snacks-eatables",
+      "metadata": {
+        "origin": "Namakkal, Tamil Nadu",
+        "dietary_tags": "vegetarian,gluten_free,no_preservatives",
+        "shelf_life_months": 4,
+        "storage_instructions": "Store in a cool, dry airtight container"
+      },
+      "options": [{ "title": "Weight", "values": ["50g", "100g", "250g"] }],
+      "variants": [
+        {
+          "title": "50g",
+          "sku": "GN-SNK-GNC-50G",
+          "options": { "Weight": "50g" },
+          "metadata": { "pack_label": "50g Pack", "servings_approx": 2 },
+          "prices": { "INR": 50, "USD": 3, "CAD": 4 }
+        },
+        {
+          "title": "100g",
+          "sku": "GN-SNK-GNC-100G",
+          "options": { "Weight": "100g" },
+          "metadata": { "pack_label": "100g Pack", "servings_approx": 4 },
+          "prices": { "INR": 90, "USD": 4, "CAD": 6 }
+        },
+        {
+          "title": "250g",
+          "sku": "GN-SNK-GNC-250G",
+          "options": { "Weight": "250g" },
+          "metadata": { "pack_label": "250g Pack", "servings_approx": 10 },
+          "prices": { "INR": 190, "USD": 8, "CAD": 11 }
+        }
+      ]
+    },
+    {
+      "title": "Seva Mixture",
+      "subtitle": "Homemade Crunchy South Indian Mixture",
+      "handle": "seva-mixture",
+      "status": "published",
+      "discountable": true,
+      "category_handle": "snacks-eatables",
+      "metadata": {
+        "origin": "Namakkal, Tamil Nadu",
+        "dietary_tags": "vegetarian,no_preservatives",
+        "shelf_life_months": 3,
+        "storage_instructions": "Keep in an airtight container after opening"
+      },
+      "options": [{ "title": "Weight", "values": ["50g", "100g", "250g"] }],
+      "variants": [
+        {
+          "title": "50g",
+          "sku": "GN-SNK-SXM-50G",
+          "options": { "Weight": "50g" },
+          "metadata": { "pack_label": "50g Pouch", "servings_approx": 2 },
+          "prices": { "INR": 45, "USD": 3, "CAD": 4 }
+        },
+        {
+          "title": "100g",
+          "sku": "GN-SNK-SXM-100G",
+          "options": { "Weight": "100g" },
+          "metadata": { "pack_label": "100g Pouch", "servings_approx": 4 },
+          "prices": { "INR": 80, "USD": 4, "CAD": 6 }
+        },
+        {
+          "title": "250g",
+          "sku": "GN-SNK-SXM-250G",
+          "options": { "Weight": "250g" },
+          "metadata": { "pack_label": "250g Pack", "servings_approx": 10 },
+          "prices": { "INR": 175, "USD": 7, "CAD": 10 }
+        }
+      ]
+    },
+    {
+      "title": "Kaipola Chips",
+      "subtitle": "Homemade Crisp Traditional Chips",
+      "handle": "kaipola-chips",
+      "status": "published",
+      "discountable": true,
+      "category_handle": "snacks-eatables",
+      "metadata": {
+        "origin": "Namakkal, Tamil Nadu",
+        "dietary_tags": "vegetarian,no_preservatives",
+        "shelf_life_months": 3,
+        "storage_instructions": "Keep in an airtight container after opening"
+      },
+      "options": [{ "title": "Weight", "values": ["50g", "100g", "250g"] }],
+      "variants": [
+        {
+          "title": "50g",
+          "sku": "GN-SNK-KPC-50G",
+          "options": { "Weight": "50g" },
+          "metadata": { "pack_label": "50g Pouch", "servings_approx": 2 },
+          "prices": { "INR": 50, "USD": 3, "CAD": 4 }
+        },
+        {
+          "title": "100g",
+          "sku": "GN-SNK-KPC-100G",
+          "options": { "Weight": "100g" },
+          "metadata": { "pack_label": "100g Pouch", "servings_approx": 4 },
+          "prices": { "INR": 90, "USD": 4, "CAD": 6 }
+        },
+        {
+          "title": "250g",
+          "sku": "GN-SNK-KPC-250G",
+          "options": { "Weight": "250g" },
+          "metadata": { "pack_label": "250g Pack", "servings_approx": 10 },
+          "prices": { "INR": 185, "USD": 7, "CAD": 10 }
+        }
+      ]
+    },
+    {
+      "title": "Ragi Murukku",
+      "subtitle": "Finger Millet Spiral Snack",
+      "handle": "ragi-murukku",
+      "status": "published",
+      "discountable": true,
+      "category_handle": "snacks-eatables",
+      "metadata": {
+        "origin": "Namakkal, Tamil Nadu",
+        "dietary_tags": "vegetarian,millet,no_preservatives",
+        "shelf_life_months": 3,
+        "storage_instructions": "Keep in an airtight container after opening"
+      },
+      "options": [{ "title": "Weight", "values": ["50g", "100g", "250g"] }],
+      "variants": [
+        {
+          "title": "50g",
+          "sku": "GN-SNK-RGM-50G",
+          "options": { "Weight": "50g" },
+          "metadata": { "pack_label": "50g Pouch", "servings_approx": 2 },
+          "prices": { "INR": 55, "USD": 3, "CAD": 4 }
+        },
+        {
+          "title": "100g",
+          "sku": "GN-SNK-RGM-100G",
+          "options": { "Weight": "100g" },
+          "metadata": { "pack_label": "100g Pouch", "servings_approx": 4 },
+          "prices": { "INR": 100, "USD": 4, "CAD": 6 }
+        },
+        {
+          "title": "250g",
+          "sku": "GN-SNK-RGM-250G",
+          "options": { "Weight": "250g" },
+          "metadata": { "pack_label": "250g Pack", "servings_approx": 10 },
+          "prices": { "INR": 200, "USD": 8, "CAD": 11 }
+        }
+      ]
+    },
+    {
+      "title": "Kara Sev",
+      "subtitle": "Homemade Peppery Gram-Flour Sev",
+      "handle": "kara-sev",
+      "status": "published",
+      "discountable": true,
+      "category_handle": "snacks-eatables",
+      "metadata": {
+        "origin": "Namakkal, Tamil Nadu",
+        "dietary_tags": "vegetarian,gluten_free,no_preservatives",
+        "shelf_life_months": 3,
+        "storage_instructions": "Keep in an airtight container after opening"
+      },
+      "options": [{ "title": "Weight", "values": ["50g", "100g", "250g"] }],
+      "variants": [
+        {
+          "title": "50g",
+          "sku": "GN-SNK-KRS-50G",
+          "options": { "Weight": "50g" },
+          "metadata": { "pack_label": "50g Pouch", "servings_approx": 2 },
+          "prices": { "INR": 45, "USD": 3, "CAD": 4 }
+        },
+        {
+          "title": "100g",
+          "sku": "GN-SNK-KRS-100G",
+          "options": { "Weight": "100g" },
+          "metadata": { "pack_label": "100g Pouch", "servings_approx": 4 },
+          "prices": { "INR": 85, "USD": 4, "CAD": 6 }
+        },
+        {
+          "title": "250g",
+          "sku": "GN-SNK-KRS-250G",
+          "options": { "Weight": "250g" },
+          "metadata": { "pack_label": "250g Pack", "servings_approx": 10 },
+          "prices": { "INR": 180, "USD": 7, "CAD": 10 }
+        }
+      ]
+    }
+  ]
+}
