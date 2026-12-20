@@ -8,6 +8,12 @@ checkEnvVariables()
 const S3_HOSTNAME = process.env.MEDUSA_CLOUD_S3_HOSTNAME
 const S3_PATHNAME = process.env.MEDUSA_CLOUD_S3_PATHNAME
 
+const normalizedS3Pathname = S3_PATHNAME
+  ? S3_PATHNAME.startsWith("/")
+    ? S3_PATHNAME
+    : `/${S3_PATHNAME}`
+  : undefined
+
 /**
  * @type {import('next').NextConfig}
  */
@@ -54,6 +60,8 @@ const nextConfig = {
       {
         protocol: "http",
         hostname: "localhost",
+        port: "9000",
+        pathname: "/static/**",
       },
       {
         protocol: "https",
@@ -63,12 +71,14 @@ const nextConfig = {
         protocol: "https",
         hostname: "*.s3.amazonaws.com",
       },
-      ...(S3_HOSTNAME && S3_PATHNAME
+      ...(S3_HOSTNAME
         ? [
             {
               protocol: "https",
               hostname: S3_HOSTNAME,
-              pathname: S3_PATHNAME,
+              ...(normalizedS3Pathname
+                ? { pathname: normalizedS3Pathname }
+                : {}),
             },
           ]
         : []),
